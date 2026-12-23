@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Prism Glass",
+    "slug": "prism-glass-demo",
+    "version": "0.1.0",
+    "platforms": ["ios", "android"],
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "ios": { "bundleIdentifier": "com.prismglass.demo", "supportsTablet": true },
+    "android": { "package": "com.prismglass.demo" }
+  }
+}

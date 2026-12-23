@@ -1,0 +1,11 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "paths": {
+      "react-native-prism-glass": ["../../packages/native-glass/src/index.ts"]
+    }
+  },
+  "include": ["App.tsx", "backdrop.ts"]
+}
