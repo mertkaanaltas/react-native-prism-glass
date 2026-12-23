@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.expo/
+apps/demo/ios/
+apps/demo/android/
+*.tgz
+.DS_Store

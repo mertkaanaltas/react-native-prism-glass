@@ -1,0 +1,22 @@
+{
+  "name": "prism-glass-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "npm run start -w prism-glass-demo",
+    "ios": "npm run ios -w prism-glass-demo",
+    "android": "npm run android -w prism-glass-demo",
+    "build": "npm run build -w react-native-prism-glass",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run build && node --test tests/core.test.cjs",
+    "test:shader": "npm run build && node --test tests/shader.test.cjs",
+    "pack:glass": "npm pack -w react-native-prism-glass"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.0",
+    "canvaskit-wasm": "0.41.1",
+    "typescript": "5.9.3"
+  }
+}
