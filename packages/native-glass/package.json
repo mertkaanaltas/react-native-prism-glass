@@ -3,7 +3,16 @@
   "version": "0.1.0",
   "description": "Refractive SkSL glass surfaces and elastic glass components for React Native.",
   "license": "MIT",
-  "keywords": ["react-native", "skia", "sksl", "reanimated", "liquid-glass", "refraction", "ios", "android"],
+  "keywords": [
+    "react-native",
+    "skia",
+    "sksl",
+    "reanimated",
+    "liquid-glass",
+    "refraction",
+    "ios",
+    "android"
+  ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "react-native": "./src/index.ts",
@@ -16,7 +25,11 @@
     "./package.json": "./package.json"
   },
   "sideEffects": false,
-  "files": ["dist", "src", "README.md"],
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json",
@@ -29,5 +42,13 @@
     "react-native-reanimated": ">=4.5.0 <5",
     "react-native-worklets": ">=0.10.0 <1"
   },
-  "publishConfig": { "access": "public" }
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mertkaanaltas/react-native-prism-glass.git",
+    "directory": "packages/native-glass"
+  },
+  "homepage": "https://github.com/mertkaanaltas/react-native-prism-glass#readme"
 }
