@@ -2,7 +2,11 @@
 
 Refractive buttons, switches, cards and accordions for React Native. Prism Glass draws a shared image behind the controls and uses a Skia shader to bend its pixels around each edge. Reanimated drives the press and expansion effects.
 
-[Türkçe](README.tr.md) · [Component API and examples (Turkish)](packages/native-glass/README.md)
+[Interactive web demo](https://mertkaanaltas.github.io/react-native-prism-glass/) · [Türkçe](README.tr.md) · [Component API and examples (Turkish)](packages/native-glass/README.md)
+
+![Prism Glass accordion expanding over a striped background](docs/prism.gif)
+
+The GIF uses the library’s SkSL shader in CanvasKit. The interactive browser demo simulates the effect with Canvas 2D. Use the Expo app to evaluate native rendering.
 
 ## Try the Expo demo
 
